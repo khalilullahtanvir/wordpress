@@ -1,0 +1,23 @@
+/*
+ Theme Name: Colo Shop
+ Theme URI: https://example.com/colo-shop
+ Author: Takiul Hasan
+ Author URI: https://example.com
+ Description: A WooCommerce-compatible theme based on Colo Shop template
+ Version: 1.0
+ License: GNU General Public License v2 or later
+ License URI: http://www.gnu.org/licenses/gpl-2.0.html
+ Text Domain: coloshop
+ Tags: e-commerce, woocommerce, shop
+*/
+#sidebar {
+    display: none !important;
+}
+
+#main {
+    padding-top: 150px;
+}
+
+.footer {
+    clear: both;
+}
